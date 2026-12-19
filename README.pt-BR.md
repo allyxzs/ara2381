@@ -14,7 +14,9 @@ Reuso adaptativo pode manter elementos importantes e apoiar novas funções.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2381/actions).
 
